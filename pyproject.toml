@@ -62,9 +62,9 @@ dependencies = [
 duramark = "duramark.cli.main:main"
 
 [project.urls]
-Homepage = "https://github.com/DuraMark/DuraMark"
-Repository = "https://github.com/DuraMark/DuraMark"
-Issues = "https://github.com/DuraMark/DuraMark/issues"
+Homepage = "https://github.com/VoicePrivacy/DuraMark-code"
+Repository = "https://github.com/VoicePrivacy/DuraMark-code"
+Issues = "https://github.com/VoicePrivacy/DuraMark-code/issues"
 
 [tool.setuptools.packages.find]
 include = ["duramark*"]

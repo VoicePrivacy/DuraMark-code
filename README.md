@@ -40,8 +40,8 @@ python -c "import torch; print(f'CUDA available: {torch.cuda.is_available()}'); 
 
 ```bash
 # Clone the repository (with Matcha-TTS submodule)
-git clone --recursive https://github.com/DuraMark/DuraMark.git
-cd DuraMark
+git clone --recursive https://github.com/VoicePrivacy/DuraMark-code.git
+cd DuraMark-code
 
 # Install DuraMark in editable mode
 pip install -e .
